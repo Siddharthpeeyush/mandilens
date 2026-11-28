@@ -1,0 +1,169 @@
+market,commodity,forecast_date,horizon_days,forecast_price,lo80,hi80,method
+Azadpur,Onion,2026-11-27,1,3457.23,3309.47,3841.09,empirical_q10_q90
+Azadpur,Onion,2026-11-28,2,3394.72,3185.75,3937.58,empirical_q10_q90
+Azadpur,Onion,2026-11-29,3,3339.35,3083.42,4004.22,empirical_q10_q90
+Azadpur,Onion,2026-11-30,4,3280.57,2985.05,4048.3,empirical_q10_q90
+Azadpur,Onion,2026-12-01,5,3227.21,2896.81,4085.55,empirical_q10_q90
+Azadpur,Onion,2026-12-02,6,3177.49,2815.55,4117.76,empirical_q10_q90
+Azadpur,Onion,2026-12-03,7,3130.38,2739.44,4145.99,empirical_q10_q90
+Azadpur,Potato,2026-11-27,1,1234.72,1085.85,1287.05,empirical_q10_q90
+Azadpur,Potato,2026-11-28,2,1267.41,1056.88,1341.41,empirical_q10_q90
+Azadpur,Potato,2026-11-29,3,1285.61,1027.76,1376.24,empirical_q10_q90
+Azadpur,Potato,2026-11-30,4,1320.09,1022.35,1424.74,empirical_q10_q90
+Azadpur,Potato,2026-12-01,5,1343.91,1011.03,1460.92,empirical_q10_q90
+Azadpur,Potato,2026-12-02,6,1360.29,995.63,1488.47,empirical_q10_q90
+Azadpur,Potato,2026-12-03,7,1377.45,983.58,1515.9,empirical_q10_q90
+Azadpur,Tomato,2026-11-27,1,2009.72,1688.25,2351.62,empirical_q10_q90
+Azadpur,Tomato,2026-11-28,2,2042.37,1587.74,2525.89,empirical_q10_q90
+Azadpur,Tomato,2026-11-29,3,2068.4,1511.59,2660.58,empirical_q10_q90
+Azadpur,Tomato,2026-11-30,4,2101.75,1458.81,2785.54,empirical_q10_q90
+Azadpur,Tomato,2026-12-01,5,2126.91,1408.08,2891.41,empirical_q10_q90
+Azadpur,Tomato,2026-12-02,6,2148.38,1360.94,2985.85,empirical_q10_q90
+Azadpur,Tomato,2026-12-03,7,2168.63,1318.1,3073.2,empirical_q10_q90
+Bowenpally,Onion,2026-11-27,1,2266.08,2118.32,2649.94,empirical_q10_q90
+Bowenpally,Onion,2026-11-28,2,2283.26,2074.29,2826.12,empirical_q10_q90
+Bowenpally,Onion,2026-11-29,3,2318.18,2062.25,2983.05,empirical_q10_q90
+Bowenpally,Onion,2026-11-30,4,2312.54,2017.02,3080.27,empirical_q10_q90
+Bowenpally,Onion,2026-12-01,5,2317.76,1987.36,3176.1,empirical_q10_q90
+Bowenpally,Onion,2026-12-02,6,2324.87,1962.93,3265.14,empirical_q10_q90
+Bowenpally,Onion,2026-12-03,7,2329.17,1938.23,3344.78,empirical_q10_q90
+Bowenpally,Potato,2026-11-27,1,1514.39,1365.52,1566.72,empirical_q10_q90
+Bowenpally,Potato,2026-11-28,2,1444.13,1233.6,1518.13,empirical_q10_q90
+Bowenpally,Potato,2026-11-29,3,1544.72,1286.87,1635.35,empirical_q10_q90
+Bowenpally,Potato,2026-11-30,4,1510.18,1212.44,1614.83,empirical_q10_q90
+Bowenpally,Potato,2026-12-01,5,1482.3,1149.42,1599.31,empirical_q10_q90
+Bowenpally,Potato,2026-12-02,6,1496.05,1131.39,1624.23,empirical_q10_q90
+Bowenpally,Potato,2026-12-03,7,1491.03,1097.16,1629.48,empirical_q10_q90
+Bowenpally,Tomato,2026-11-27,1,1775.17,1453.7,2117.07,empirical_q10_q90
+Bowenpally,Tomato,2026-11-28,2,1797.5,1342.87,2281.02,empirical_q10_q90
+Bowenpally,Tomato,2026-11-29,3,1856.61,1299.8,2448.79,empirical_q10_q90
+Bowenpally,Tomato,2026-11-30,4,1923.32,1280.38,2607.11,empirical_q10_q90
+Bowenpally,Tomato,2026-12-01,5,1965.29,1246.46,2729.79,empirical_q10_q90
+Bowenpally,Tomato,2026-12-02,6,2006.31,1218.87,2843.78,empirical_q10_q90
+Bowenpally,Tomato,2026-12-03,7,2044.7,1194.17,2949.27,empirical_q10_q90
+Koyambedu,Onion,2026-11-27,1,2404.23,2256.47,2788.09,empirical_q10_q90
+Koyambedu,Onion,2026-11-28,2,2402.11,2193.14,2944.97,empirical_q10_q90
+Koyambedu,Onion,2026-11-29,3,2425.39,2169.46,3090.26,empirical_q10_q90
+Koyambedu,Onion,2026-11-30,4,2416.43,2120.91,3184.16,empirical_q10_q90
+Koyambedu,Onion,2026-12-01,5,2414.88,2084.48,3273.22,empirical_q10_q90
+Koyambedu,Onion,2026-12-02,6,2415.75,2053.81,3356.02,empirical_q10_q90
+Koyambedu,Onion,2026-12-03,7,2414.7,2023.76,3430.31,empirical_q10_q90
+Koyambedu,Potato,2026-11-27,1,1605.27,1456.4,1657.6,empirical_q10_q90
+Koyambedu,Potato,2026-11-28,2,1567.77,1357.24,1641.77,empirical_q10_q90
+Koyambedu,Potato,2026-11-29,3,1617.65,1359.8,1708.28,empirical_q10_q90
+Koyambedu,Potato,2026-11-30,4,1570.68,1272.94,1675.33,empirical_q10_q90
+Koyambedu,Potato,2026-12-01,5,1543.91,1211.03,1660.92,empirical_q10_q90
+Koyambedu,Potato,2026-12-02,6,1543.9,1179.24,1672.08,empirical_q10_q90
+Koyambedu,Potato,2026-12-03,7,1529.97,1136.1,1668.42,empirical_q10_q90
+Koyambedu,Tomato,2026-11-27,1,2480.5,2159.03,2822.4,empirical_q10_q90
+Koyambedu,Tomato,2026-11-28,2,2390.09,1935.46,2873.61,empirical_q10_q90
+Koyambedu,Tomato,2026-11-29,3,2481.22,1924.41,3073.4,empirical_q10_q90
+Koyambedu,Tomato,2026-11-30,4,2431.98,1789.04,3115.77,empirical_q10_q90
+Koyambedu,Tomato,2026-12-01,5,2406.07,1687.24,3170.57,empirical_q10_q90
+Koyambedu,Tomato,2026-12-02,6,2407.62,1620.18,3245.09,empirical_q10_q90
+Koyambedu,Tomato,2026-12-03,7,2393.28,1542.75,3297.85,empirical_q10_q90
+Muhana,Onion,2026-11-27,1,2117.98,1970.22,2501.84,empirical_q10_q90
+Muhana,Onion,2026-11-28,2,2129.66,1920.69,2672.52,empirical_q10_q90
+Muhana,Onion,2026-11-29,3,2154.25,1898.32,2819.12,empirical_q10_q90
+Muhana,Onion,2026-11-30,4,2167.65,1872.13,2935.38,empirical_q10_q90
+Muhana,Onion,2026-12-01,5,2181.54,1851.14,3039.88,empirical_q10_q90
+Muhana,Onion,2026-12-02,6,2195.6,1833.66,3135.87,empirical_q10_q90
+Muhana,Onion,2026-12-03,7,2208.26,1817.32,3223.87,empirical_q10_q90
+Muhana,Potato,2026-11-27,1,1418.6,1269.73,1470.93,empirical_q10_q90
+Muhana,Potato,2026-11-28,2,1400.49,1189.96,1474.49,empirical_q10_q90
+Muhana,Potato,2026-11-29,3,1413.76,1155.91,1504.39,empirical_q10_q90
+Muhana,Potato,2026-11-30,4,1428.61,1130.87,1533.26,empirical_q10_q90
+Muhana,Potato,2026-12-01,5,1430.53,1097.65,1547.54,empirical_q10_q90
+Muhana,Potato,2026-12-02,6,1435.62,1070.96,1563.8,empirical_q10_q90
+Muhana,Potato,2026-12-03,7,1441.78,1047.91,1580.23,empirical_q10_q90
+Muhana,Tomato,2026-11-27,1,2108.22,1786.75,2450.12,empirical_q10_q90
+Muhana,Tomato,2026-11-28,2,2148.96,1694.33,2632.48,empirical_q10_q90
+Muhana,Tomato,2026-11-29,3,2112.57,1555.76,2704.75,empirical_q10_q90
+Muhana,Tomato,2026-11-30,4,2158.7,1515.76,2842.49,empirical_q10_q90
+Muhana,Tomato,2026-12-01,5,2181.05,1462.22,2945.55,empirical_q10_q90
+Muhana,Tomato,2026-12-02,6,2189.61,1402.17,3027.08,empirical_q10_q90
+Muhana,Tomato,2026-12-03,7,2206.88,1356.35,3111.45,empirical_q10_q90
+Naroda,Onion,2026-11-27,1,2508.37,2360.61,2892.23,empirical_q10_q90
+Naroda,Onion,2026-11-28,2,2468.26,2259.29,3011.12,empirical_q10_q90
+Naroda,Onion,2026-11-29,3,2504.15,2248.22,3169.02,empirical_q10_q90
+Naroda,Onion,2026-11-30,4,2489.44,2193.92,3257.17,empirical_q10_q90
+Naroda,Onion,2026-12-01,5,2481.24,2150.84,3339.58,empirical_q10_q90
+Naroda,Onion,2026-12-02,6,2478.99,2117.05,3419.26,empirical_q10_q90
+Naroda,Onion,2026-12-03,7,2474.11,2083.17,3489.72,empirical_q10_q90
+Naroda,Potato,2026-11-27,1,1552.22,1403.35,1604.55,empirical_q10_q90
+Naroda,Potato,2026-11-28,2,1497.9,1287.37,1571.9,empirical_q10_q90
+Naroda,Potato,2026-11-29,3,1530.08,1272.23,1620.71,empirical_q10_q90
+Naroda,Potato,2026-11-30,4,1517.03,1219.29,1621.68,empirical_q10_q90
+Naroda,Potato,2026-12-01,5,1498.76,1165.88,1615.77,empirical_q10_q90
+Naroda,Potato,2026-12-02,6,1499.23,1134.57,1627.41,empirical_q10_q90
+Naroda,Potato,2026-12-03,7,1495.0,1101.13,1633.45,empirical_q10_q90
+Naroda,Tomato,2026-11-27,1,2702.71,2381.24,3044.61,empirical_q10_q90
+Naroda,Tomato,2026-11-28,2,2585.73,2131.1,3069.25,empirical_q10_q90
+Naroda,Tomato,2026-11-29,3,2621.88,2065.07,3214.06,empirical_q10_q90
+Naroda,Tomato,2026-11-30,4,2570.38,1927.44,3254.17,empirical_q10_q90
+Naroda,Tomato,2026-12-01,5,2528.95,1810.12,3293.45,empirical_q10_q90
+Naroda,Tomato,2026-12-02,6,2511.56,1724.12,3349.03,empirical_q10_q90
+Naroda,Tomato,2026-12-03,7,2486.42,1635.89,3390.99,empirical_q10_q90
+Sealdah Koley Market,Onion,2026-11-27,1,2295.62,2147.86,2679.48,empirical_q10_q90
+Sealdah Koley Market,Onion,2026-11-28,2,2335.69,2126.72,2878.55,empirical_q10_q90
+Sealdah Koley Market,Onion,2026-11-29,3,2329.91,2073.98,2994.78,empirical_q10_q90
+Sealdah Koley Market,Onion,2026-11-30,4,2332.85,2037.33,3100.58,empirical_q10_q90
+Sealdah Koley Market,Onion,2026-12-01,5,2339.33,2008.93,3197.67,empirical_q10_q90
+Sealdah Koley Market,Onion,2026-12-02,6,2342.84,1980.9,3283.11,empirical_q10_q90
+Sealdah Koley Market,Onion,2026-12-03,7,2346.46,1955.52,3362.07,empirical_q10_q90
+Sealdah Koley Market,Potato,2026-11-27,1,1437.89,1289.02,1490.22,empirical_q10_q90
+Sealdah Koley Market,Potato,2026-11-28,2,1539.3,1328.77,1613.3,empirical_q10_q90
+Sealdah Koley Market,Potato,2026-11-29,3,1498.43,1240.58,1589.06,empirical_q10_q90
+Sealdah Koley Market,Potato,2026-11-30,4,1475.54,1177.8,1580.19,empirical_q10_q90
+Sealdah Koley Market,Potato,2026-12-01,5,1491.23,1158.35,1608.24,empirical_q10_q90
+Sealdah Koley Market,Potato,2026-12-02,6,1485.56,1120.9,1613.74,empirical_q10_q90
+Sealdah Koley Market,Potato,2026-12-03,7,1477.9,1084.03,1616.35,empirical_q10_q90
+Sealdah Koley Market,Tomato,2026-11-27,1,3017.31,2695.84,3359.21,empirical_q10_q90
+Sealdah Koley Market,Tomato,2026-11-28,2,2941.53,2486.9,3425.05,empirical_q10_q90
+Sealdah Koley Market,Tomato,2026-11-29,3,2881.12,2324.31,3473.3,empirical_q10_q90
+Sealdah Koley Market,Tomato,2026-11-30,4,2803.75,2160.81,3487.54,empirical_q10_q90
+Sealdah Koley Market,Tomato,2026-12-01,5,2745.35,2026.52,3509.85,empirical_q10_q90
+Sealdah Koley Market,Tomato,2026-12-02,6,2695.53,1908.09,3533.0,empirical_q10_q90
+Sealdah Koley Market,Tomato,2026-12-03,7,2648.54,1798.01,3553.11,empirical_q10_q90
+Vashi,Onion,2026-11-27,1,2141.78,1994.02,2525.64,empirical_q10_q90
+Vashi,Onion,2026-11-28,2,2154.49,1945.52,2697.35,empirical_q10_q90
+Vashi,Onion,2026-11-29,3,2163.02,1907.09,2827.89,empirical_q10_q90
+Vashi,Onion,2026-11-30,4,2180.58,1885.06,2948.31,empirical_q10_q90
+Vashi,Onion,2026-12-01,5,2194.27,1863.87,3052.61,empirical_q10_q90
+Vashi,Onion,2026-12-02,6,2206.64,1844.7,3146.91,empirical_q10_q90
+Vashi,Onion,2026-12-03,7,2218.85,1827.91,3234.46,empirical_q10_q90
+Vashi,Potato,2026-11-27,1,1449.65,1300.78,1501.98,empirical_q10_q90
+Vashi,Potato,2026-11-28,2,1477.77,1267.24,1551.77,empirical_q10_q90
+Vashi,Potato,2026-11-29,3,1420.25,1162.4,1510.88,empirical_q10_q90
+Vashi,Potato,2026-11-30,4,1443.5,1145.76,1548.15,empirical_q10_q90
+Vashi,Potato,2026-12-01,5,1457.66,1124.78,1574.67,empirical_q10_q90
+Vashi,Potato,2026-12-02,6,1449.24,1084.58,1577.42,empirical_q10_q90
+Vashi,Potato,2026-12-03,7,1452.73,1058.86,1591.18,empirical_q10_q90
+Vashi,Tomato,2026-11-27,1,2470.85,2149.38,2812.75,empirical_q10_q90
+Vashi,Tomato,2026-11-28,2,2449.0,1994.37,2932.52,empirical_q10_q90
+Vashi,Tomato,2026-11-29,3,2413.67,1856.86,3005.85,empirical_q10_q90
+Vashi,Tomato,2026-11-30,4,2411.18,1768.24,3094.97,empirical_q10_q90
+Vashi,Tomato,2026-12-01,5,2399.72,1680.89,3164.22,empirical_q10_q90
+Vashi,Tomato,2026-12-02,6,2386.78,1599.34,3224.25,empirical_q10_q90
+Vashi,Tomato,2026-12-03,7,2379.05,1528.52,3283.62,empirical_q10_q90
+Yeshwanthpur,Onion,2026-11-27,1,2105.7,1957.94,2489.56,empirical_q10_q90
+Yeshwanthpur,Onion,2026-11-28,2,2138.91,1929.94,2681.77,empirical_q10_q90
+Yeshwanthpur,Onion,2026-11-29,3,2147.53,1891.6,2812.4,empirical_q10_q90
+Yeshwanthpur,Onion,2026-11-30,4,2163.53,1868.01,2931.26,empirical_q10_q90
+Yeshwanthpur,Onion,2026-12-01,5,2179.26,1848.86,3037.6,empirical_q10_q90
+Yeshwanthpur,Onion,2026-12-02,6,2192.57,1830.63,3132.84,empirical_q10_q90
+Yeshwanthpur,Onion,2026-12-03,7,2205.48,1814.54,3221.09,empirical_q10_q90
+Yeshwanthpur,Potato,2026-11-27,1,1424.07,1275.2,1476.4,empirical_q10_q90
+Yeshwanthpur,Potato,2026-11-28,2,1474.37,1263.84,1548.37,empirical_q10_q90
+Yeshwanthpur,Potato,2026-11-29,3,1455.04,1197.19,1545.67,empirical_q10_q90
+Yeshwanthpur,Potato,2026-11-30,4,1450.75,1153.01,1555.4,empirical_q10_q90
+Yeshwanthpur,Potato,2026-12-01,5,1461.48,1128.6,1578.49,empirical_q10_q90
+Yeshwanthpur,Potato,2026-12-02,6,1460.49,1095.83,1588.67,empirical_q10_q90
+Yeshwanthpur,Potato,2026-12-03,7,1459.48,1065.61,1597.93,empirical_q10_q90
+Yeshwanthpur,Tomato,2026-11-27,1,2178.19,1856.72,2520.09,empirical_q10_q90
+Yeshwanthpur,Tomato,2026-11-28,2,2243.29,1788.66,2726.81,empirical_q10_q90
+Yeshwanthpur,Tomato,2026-11-29,3,2244.42,1687.61,2836.6,empirical_q10_q90
+Yeshwanthpur,Tomato,2026-11-30,4,2243.79,1600.85,2927.58,empirical_q10_q90
+Yeshwanthpur,Tomato,2026-12-01,5,2258.07,1539.24,3022.57,empirical_q10_q90
+Yeshwanthpur,Tomato,2026-12-02,6,2264.14,1476.7,3101.61,empirical_q10_q90
+Yeshwanthpur,Tomato,2026-12-03,7,2268.78,1418.25,3173.35,empirical_q10_q90
