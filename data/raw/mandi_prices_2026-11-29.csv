@@ -1,0 +1,72 @@
+state,district,market,commodity,variety,grade,arrival_date,min_price,max_price,modal_price,arrival_tonnes,msp_rs
+All India,All Districts,National,Bajra(Pearl Millet/Cumbu),Aggregate,FAQ,27/11/2026,,,2552.89,6161.15,2900
+All India,All Districts,National,Bajra(Pearl Millet/Cumbu),Aggregate,FAQ,26/11/2026,,,2579.37,6676.53,2900
+All India,All Districts,National,Bajra(Pearl Millet/Cumbu),Aggregate,FAQ,25/11/2026,,,2559.95,7758.99,2900
+All India,All Districts,National,Barley,Aggregate,FAQ,27/11/2026,,,2642.19,174.45,2150
+All India,All Districts,National,Barley,Aggregate,FAQ,26/11/2026,,,2892.7,67.03,2150
+All India,All Districts,National,Barley,Aggregate,FAQ,25/11/2026,,,2665.57,89.97,2150
+All India,All Districts,National,Jowar(Sorghum),Aggregate,FAQ,27/11/2026,,,3968.06,921.9,4023
+All India,All Districts,National,Jowar(Sorghum),Aggregate,FAQ,26/11/2026,,,3999.52,618.76,4023
+All India,All Districts,National,Jowar(Sorghum),Aggregate,FAQ,25/11/2026,,,3726.23,539.94,4023
+All India,All Districts,National,Maize,Aggregate,FAQ,27/11/2026,,,2598.02,76012.74,2410
+All India,All Districts,National,Maize,Aggregate,FAQ,26/11/2026,,,2659.48,83251.17,2410
+All India,All Districts,National,Maize,Aggregate,FAQ,25/11/2026,,,2700.95,91846.55,2410
+All India,All Districts,National,Paddy(Common),Aggregate,FAQ,27/11/2026,,,3192.59,147001.37,2441
+All India,All Districts,National,Paddy(Common),Aggregate,FAQ,26/11/2026,,,3140.37,139037.91,2441
+All India,All Districts,National,Paddy(Common),Aggregate,FAQ,25/11/2026,,,3141.16,154641.42,2441
+All India,All Districts,National,Paddy(Fine/Grade-A),Aggregate,FAQ,27/11/2026,,,2827.77,5330.52,2461
+All India,All Districts,National,Paddy(Fine/Grade-A),Aggregate,FAQ,26/11/2026,,,2804.12,6908.04,2461
+All India,All Districts,National,Paddy(Fine/Grade-A),Aggregate,FAQ,25/11/2026,,,2858.39,3973.25,2461
+All India,All Districts,National,Ragi(Finger Millet),Aggregate,FAQ,27/11/2026,,,5510,0.3,5205
+All India,All Districts,National,Ragi(Finger Millet),Aggregate,FAQ,26/11/2026,,,3486.47,134.4,5205
+All India,All Districts,National,Ragi(Finger Millet),Aggregate,FAQ,25/11/2026,,,3256.39,89.3,5205
+All India,All Districts,National,Wheat,Aggregate,FAQ,27/11/2026,,,2774.24,31726.71,2585
+All India,All Districts,National,Wheat,Aggregate,FAQ,26/11/2026,,,2803.31,30001.19,2585
+All India,All Districts,National,Wheat,Aggregate,FAQ,25/11/2026,,,2777.13,29815.12,2585
+All India,All Districts,National,Cotton,Aggregate,FAQ,27/11/2026,,,9093.89,22569.45,8267
+All India,All Districts,National,Cotton,Aggregate,FAQ,26/11/2026,,,9126.31,24147.05,8267
+All India,All Districts,National,Cotton,Aggregate,FAQ,25/11/2026,,,9085.01,25698.45,8267
+All India,All Districts,National,Jute,Aggregate,FAQ,27/11/2026,,,325,30.77,5650
+All India,All Districts,National,Copra,Aggregate,FAQ,27/11/2026,,,17411.35,4.23,12100
+All India,All Districts,National,Copra,Aggregate,FAQ,26/11/2026,,,15787.96,11.13,12100
+All India,All Districts,National,Copra,Aggregate,FAQ,25/11/2026,,,22429.58,116.62,12100
+All India,All Districts,National,Groundnut,Aggregate,FAQ,27/11/2026,,,7276.29,7679.04,7517
+All India,All Districts,National,Groundnut,Aggregate,FAQ,26/11/2026,,,7491.22,7348.08,7517
+All India,All Districts,National,Groundnut,Aggregate,FAQ,25/11/2026,,,7301.19,8188.03,7517
+All India,All Districts,National,Mustard,Aggregate,FAQ,27/11/2026,,,9144.68,2357.12,6200
+All India,All Districts,National,Mustard,Aggregate,FAQ,26/11/2026,,,9032.56,2145.35,6200
+All India,All Districts,National,Mustard,Aggregate,FAQ,25/11/2026,,,9091,2645.41,6200
+All India,All Districts,National,Safflower,Aggregate,FAQ,26/11/2026,,,6669.02,15.3,6540
+All India,All Districts,National,Safflower,Aggregate,FAQ,25/11/2026,,,6335.98,75.1,6540
+All India,All Districts,National,Sesamum (Gingelly/Til),Aggregate,FAQ,27/11/2026,,,14505.69,452.54,10346
+All India,All Districts,National,Sesamum (Gingelly/Til),Aggregate,FAQ,26/11/2026,,,14339.81,473.73,10346
+All India,All Districts,National,Sesamum (Gingelly/Til),Aggregate,FAQ,25/11/2026,,,14358.88,535.36,10346
+All India,All Districts,National,Soyabean,Aggregate,FAQ,27/11/2026,,,7427.08,35656.1,5708
+All India,All Districts,National,Soyabean,Aggregate,FAQ,26/11/2026,,,7391.03,36252.98,5708
+All India,All Districts,National,Soyabean,Aggregate,FAQ,25/11/2026,,,7548.38,38091.71,5708
+All India,All Districts,National,Sunflower (Seed),Aggregate,FAQ,26/11/2026,,,8119.6,46,8343
+All India,All Districts,National,Sunflower (Seed),Aggregate,FAQ,25/11/2026,,,7969.05,43.5,8343
+All India,All Districts,National,Bengal Gram (Gram)(Whole),Aggregate,FAQ,27/11/2026,,,7243.95,2679.13,5875
+All India,All Districts,National,Bengal Gram (Gram)(Whole),Aggregate,FAQ,26/11/2026,,,7331.75,2265.26,5875
+All India,All Districts,National,Bengal Gram (Gram)(Whole),Aggregate,FAQ,25/11/2026,,,7372.4,3035.18,5875
+All India,All Districts,National,Black Gram (Urd Beans)(Whole),Aggregate,FAQ,27/11/2026,,,7374.74,1982.46,8200
+All India,All Districts,National,Black Gram (Urd Beans)(Whole),Aggregate,FAQ,26/11/2026,,,7667.86,1889.08,8200
+All India,All Districts,National,Black Gram (Urd Beans)(Whole),Aggregate,FAQ,25/11/2026,,,7596.37,2032.53,8200
+All India,All Districts,National,Green Gram (Moong)(Whole),Aggregate,FAQ,27/11/2026,,,8055.29,885.82,8780
+All India,All Districts,National,Green Gram (Moong)(Whole),Aggregate,FAQ,26/11/2026,,,8449.06,698.85,8780
+All India,All Districts,National,Green Gram (Moong)(Whole),Aggregate,FAQ,25/11/2026,,,8150.9,1072.23,8780
+All India,All Districts,National,Lentil (Masur)(Whole),Aggregate,FAQ,27/11/2026,,,7872.52,520.32,7000
+All India,All Districts,National,Lentil (Masur)(Whole),Aggregate,FAQ,26/11/2026,,,8037.37,475.68,7000
+All India,All Districts,National,Lentil (Masur)(Whole),Aggregate,FAQ,25/11/2026,,,7421.59,616.06,7000
+All India,All Districts,National,Red gram (Tur)(Whole),Aggregate,FAQ,27/11/2026,,,9466.74,1267.46,8450
+All India,All Districts,National,Red gram (Tur)(Whole),Aggregate,FAQ,26/11/2026,,,9335.17,1452.12,8450
+All India,All Districts,National,Red gram (Tur)(Whole),Aggregate,FAQ,25/11/2026,,,9597.51,1796.27,8450
+All India,All Districts,National,Onion,Aggregate,FAQ,27/11/2026,,,2840.28,21335.18,
+All India,All Districts,National,Onion,Aggregate,FAQ,26/11/2026,,,3865.91,19040.64,
+All India,All Districts,National,Onion,Aggregate,FAQ,25/11/2026,,,3134.29,21285.91,
+All India,All Districts,National,Potato,Aggregate,FAQ,27/11/2026,,,638.75,45337.79,
+All India,All Districts,National,Potato,Aggregate,FAQ,26/11/2026,,,634.22,41710.59,
+All India,All Districts,National,Potato,Aggregate,FAQ,25/11/2026,,,641.04,45775.96,
+All India,All Districts,National,Tomato,Aggregate,FAQ,27/11/2026,,,1758.36,7797.69,
+All India,All Districts,National,Tomato,Aggregate,FAQ,26/11/2026,,,1772.27,7436.15,
+All India,All Districts,National,Tomato,Aggregate,FAQ,25/11/2026,,,1850.01,6396.12,
