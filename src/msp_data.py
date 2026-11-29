@@ -60,6 +60,12 @@ for alias, canonical in {
     "tur": "Tur / Arhar",
     "arhar": "Tur / Arhar",
     "pigeon pea": "Tur / Arhar",
+    # Portal spellings of Tur/Arhar (Agmarknet "Market Wise Price & Arrival"
+    # table, added Day 49 — 2026-11-28): the portal publishes the crop as
+    # "Red gram" / "Red Gram (Tur/Arhar)" / "Red Gram/Arhar/Tur(Whole)".
+    "red gram": "Tur / Arhar",
+    "red gram tur/arhar": "Tur / Arhar",
+    "red gram/arhar/turwhole": "Tur / Arhar",
     "masur": "Lentil (Masur)",
     "lentil": "Lentil (Masur)",
     "chana": "Gram",
