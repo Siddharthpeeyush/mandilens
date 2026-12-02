@@ -10,20 +10,24 @@ direction is printed with the move.
 
 ## Today
 
-- Latest data date: **2026-11-27** (run 2026-11-29, lag 2 day(s)).
-- Series evaluated: **29**; alerts fired: **5**.
+- Latest data date: **2026-11-30** (run 2026-12-02, lag 2 day(s)).
+- Series evaluated: **31**; alerts fired: **9**.
 
 | Commodity | Market | Previous | Latest | Change |
 |---|---|---|---|---|
-| Ragi(Finger Millet) | National | ₹3,486 (2026-11-26) | ₹5,510 | 🔺 +58.0% |
-| Onion | National | ₹3,866 (2026-11-26) | ₹2,840 | 🔻 -26.5% |
-| Tomato | Bowenpally | ₹1,600 (2026-11-26) | ₹1,200 | 🔻 -25.0% |
-| Potato | Bowenpally | ₹1,784 (2026-11-26) | ₹1,519 | 🔻 -14.9% |
-| Copra | National | ₹15,788 (2026-11-26) | ₹17,411 | 🔺 +10.3% |
+| Jowar(Sorghum) | National | ₹2,566 (2026-11-29) | ₹4,104 | 🔺 +60.0% |
+| Copra | National | ₹25,633 (2026-11-29) | ₹17,297 | 🔻 -32.5% |
+| Onion | National | ₹3,606 (2026-11-29) | ₹2,549 | 🔻 -29.3% |
+| Potato | Bowenpally | ₹1,245 (2026-11-29) | ₹1,577 | 🔺 +26.6% |
+| Lentil(Masur)(Whole) | National | ₹5,766 (2026-11-29) | ₹6,887 | 🔺 +19.4% |
+| Sugarcane | National | ₹430 (2026-11-14) | ₹360 | 🔻 -16.3% |
+| Ragi(Finger Millet) | National | ₹3,000 (2026-11-29) | ₹3,487 | 🔺 +16.2% |
+| Bajra(Pearl Millet/Cumbu) | National | ₹2,797 (2026-11-29) | ₹2,465 | 🔻 -11.9% |
+| Potato | National | ₹697 (2026-11-29) | ₹624 | 🔻 -10.5% |
 
 ## Backtest — does the rule fire on the motivating example?
 
-- Same rule run over every date in the dataset: **479 alerts** across 58 trading days (18 on the busiest day).
+- Same rule run over every date in the dataset: **502 alerts** across 61 trading days (18 on the busiest day).
 - Jowar(Sorghum) at National, 07 Nov 2026 (the move the 09 Nov daily log reported): **+57.6% — ALERT FIRED** ✓ (the move that motivated this rule).
 - The +57.6% itself is a revision artefact, not a real
   one-day market move (Day 34): the portal's first publication
@@ -50,4 +54,4 @@ direction is printed with the move.
   future daily report carries the alerts section
   automatically.
 
-![price alerts](../charts/price_alerts_2026-11-29.svg)
+![price alerts](../charts/price_alerts_2026-12-02.svg)

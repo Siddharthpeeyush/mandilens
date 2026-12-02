@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="306" font-family="sans-serif">
+<rect x="0" y="0" width="640" height="306" fill="#fdfefe" stroke="#d5dbdb"/>
+<text x="12" y="27" font-size="13" font-weight="bold">Price alerts — 2026-11-30  ·  |move| &gt; 10% day-over-day (9 of 31 series)</text>
+<text x="12" y="56" font-size="12" fill="#333">Jowar(Sorghum) · National</text>
+<rect x="400" y="45" width="220" height="14" fill="#c0392b"/>
+<text x="630" y="56" font-size="12" font-weight="bold" fill="#c0392b">+60.0%</text>
+<text x="12" y="82" font-size="12" fill="#333">Copra · National</text>
+<rect x="400" y="71" width="119" height="14" fill="#2471a3"/>
+<text x="529" y="82" font-size="12" font-weight="bold" fill="#2471a3">-32.5%</text>
+<text x="12" y="108" font-size="12" fill="#333">Onion · National</text>
+<rect x="400" y="97" width="107" height="14" fill="#2471a3"/>
+<text x="517" y="108" font-size="12" font-weight="bold" fill="#2471a3">-29.3%</text>
+<text x="12" y="134" font-size="12" fill="#333">Potato · Bowenpally</text>
+<rect x="400" y="123" width="97" height="14" fill="#c0392b"/>
+<text x="507" y="134" font-size="12" font-weight="bold" fill="#c0392b">+26.6%</text>
+<text x="12" y="160" font-size="12" fill="#333">Lentil(Masur)(Whole) · National</text>
+<rect x="400" y="149" width="71" height="14" fill="#c0392b"/>
+<text x="481" y="160" font-size="12" font-weight="bold" fill="#c0392b">+19.4%</text>
+<text x="12" y="186" font-size="12" fill="#333">Sugarcane · National</text>
+<rect x="400" y="175" width="59" height="14" fill="#2471a3"/>
+<text x="469" y="186" font-size="12" font-weight="bold" fill="#2471a3">-16.3%</text>
+<text x="12" y="212" font-size="12" fill="#333">Ragi(Finger Millet) · National</text>
+<rect x="400" y="201" width="59" height="14" fill="#c0392b"/>
+<text x="469" y="212" font-size="12" font-weight="bold" fill="#c0392b">+16.2%</text>
+<text x="12" y="238" font-size="12" fill="#333">Bajra(Pearl Millet/Cumbu) · National</text>
+<rect x="400" y="227" width="43" height="14" fill="#2471a3"/>
+<text x="453" y="238" font-size="12" font-weight="bold" fill="#2471a3">-11.9%</text>
+<text x="12" y="264" font-size="12" fill="#333">Potato · National</text>
+<rect x="400" y="253" width="38" height="14" fill="#2471a3"/>
+<text x="448" y="264" font-size="12" font-weight="bold" fill="#2471a3">-10.5%</text>
+</svg>

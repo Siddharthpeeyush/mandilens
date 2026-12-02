@@ -19,15 +19,15 @@ residuals gets no empirical quantiles: its band is
 
 ## Residual base (all scored rows to date)
 
-All 534 scored residuals rest on
+All 647 scored residuals rest on
 real Agmarknet portal actuals (0 scored against seeded
 sample-mode actuals — zero). Origins: 08–13 Nov 2026.
 
 | Commodity | Scored residuals (n) | Mean horizon h_bar | q10 (₹/qtl) | q90 (₹/qtl) | Method |
 |---|---|---|---|---|---|
-| Onion | 69 | 3.80 | -256.60 | 737.98 | empirical_q10_q90 |
-| Potato | 180 | 3.78 | -288.02 | 136.92 | empirical_q10_q90 |
-| Tomato | 285 | 3.76 | -658.68 | 644.44 | empirical_q10_q90 |
+| Onion | 96 | 3.89 | -189.35 | 917.13 | empirical_q10_q90 |
+| Potato | 213 | 3.85 | -291.35 | 135.20 | empirical_q10_q90 |
+| Tomato | 338 | 3.83 | -717.32 | 609.59 | empirical_q10_q90 |
 
 ## In-sample coverage (sanity check, not an out-of-sample claim)
 
@@ -36,21 +36,21 @@ band. By construction the pooled band covers ~80% at the mean
 horizon; per-horizon numbers will drift as more scored rows
 arrive.
 
-- Onion: 82.6% inside (n=69)
-- Potato: 80.6% inside (n=180)
-- Tomato: 85.6% inside (n=285)
+- Onion: 77.1% inside (n=96)
+- Potato: 79.3% inside (n=213)
+- Tomato: 84.9% inside (n=338)
 
 ## Today's bands (cross-mandi median, ₹/qtl)
 
-| Commodity | 28 Nov | 29 Nov | 30 Nov | 01 Dec | 02 Dec | 03 Dec | 04 Dec |
+| Commodity | 01 Dec | 02 Dec | 03 Dec | 04 Dec | 05 Dec | 06 Dec | 07 Dec |
 |---|---|---|---|---|---|---|---|
-| Onion | 2,281 (2,149–2,660) | 2,310 (2,124–2,846) | 2,325 (2,097–2,981) | 2,324 (2,061–3,081) | 2,330 (2,036–3,177) | 2,336 (2,013–3,264) | 2,340 (1,992–3,342) |
-| Potato | 1,442 (1,294–1,512) | 1,487 (1,278–1,587) | 1,476 (1,219–1,598) | 1,462 (1,166–1,603) | 1,475 (1,144–1,633) | 1,472 (1,109–1,644) | 1,467 (1,075–1,653) |
-| Tomato | 2,324 (1,985–2,656) | 2,316 (1,836–2,786) | 2,328 (1,740–2,903) | 2,326 (1,647–2,990) | 2,327 (1,568–3,069) | 2,323 (1,491–3,137) | 2,321 (1,423–3,200) |
+| Onion | 2,374 (2,278–2,839) | 2,391 (2,255–3,049) | 2,399 (2,233–3,205) | 2,402 (2,209–3,332) | 2,406 (2,192–3,447) | 2,411 (2,175–3,550) | 2,415 (2,160–3,646) |
+| Potato | 1,419 (1,271–1,488) | 1,477 (1,266–1,574) | 1,453 (1,196–1,573) | 1,441 (1,144–1,579) | 1,454 (1,122–1,609) | 1,448 (1,085–1,617) | 1,448 (1,055–1,630) |
+| Tomato | 2,324 (1,958–2,636) | 2,316 (1,798–2,757) | 2,328 (1,693–2,868) | 2,326 (1,593–2,949) | 2,327 (1,507–3,024) | 2,323 (1,425–3,086) | 2,321 (1,351–3,145) |
 
 ## Hand check
 
-- Azadpur Onion base 2026-11-08 h=1: forecast 3309.70 -> band [3178.02, 3688.42] (empirical q10 -256.60 / q90 737.98, h_bar 3.80, scale sqrt(1/3.80)=0.513); actual 4019.00 -> OUTSIDE
+- Azadpur Onion base 2026-11-08 h=1: forecast 3309.70 -> band [3213.64, 3774.98] (empirical q10 -189.35 / q90 917.13, h_bar 3.89, scale sqrt(1/3.89)=0.507); actual 4019.00 -> OUTSIDE
 
 ## Verification
 
@@ -75,4 +75,4 @@ arrive.
 - Bands inherit the forecast's own limits (sample-fit history
   to 29 Oct + real rows from 10 Nov; sparse per-mandi actuals).
 
-![Forecast with 80% bands](../charts/confidence_bands_2026-11-29.svg)
+![Forecast with 80% bands](../charts/confidence_bands_2026-12-02.svg)
