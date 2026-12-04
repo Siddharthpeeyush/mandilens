@@ -1,0 +1,169 @@
+market,commodity,forecast_date,horizon_days,forecast_price,model
+Azadpur,Onion,2026-12-03,1,3471.06,ols_lag123_recursive
+Azadpur,Onion,2026-12-04,2,3413.12,ols_lag123_recursive
+Azadpur,Onion,2026-12-05,3,3360.05,ols_lag123_recursive
+Azadpur,Onion,2026-12-06,4,3306.62,ols_lag123_recursive
+Azadpur,Onion,2026-12-07,5,3257.38,ols_lag123_recursive
+Azadpur,Onion,2026-12-08,6,3211.21,ols_lag123_recursive
+Azadpur,Onion,2026-12-09,7,3167.69,ols_lag123_recursive
+Azadpur,Potato,2026-12-03,1,1205.52,ols_lag123_recursive
+Azadpur,Potato,2026-12-04,2,1240.6,ols_lag123_recursive
+Azadpur,Potato,2026-12-05,3,1256.92,ols_lag123_recursive
+Azadpur,Potato,2026-12-06,4,1288.86,ols_lag123_recursive
+Azadpur,Potato,2026-12-07,5,1313.6,ols_lag123_recursive
+Azadpur,Potato,2026-12-08,6,1329.73,ols_lag123_recursive
+Azadpur,Potato,2026-12-09,7,1346.84,ols_lag123_recursive
+Azadpur,Tomato,2026-12-03,1,1985.47,ols_lag123_recursive
+Azadpur,Tomato,2026-12-04,2,2009.4,ols_lag123_recursive
+Azadpur,Tomato,2026-12-05,3,2029.62,ols_lag123_recursive
+Azadpur,Tomato,2026-12-06,4,2055.6,ols_lag123_recursive
+Azadpur,Tomato,2026-12-07,5,2076.26,ols_lag123_recursive
+Azadpur,Tomato,2026-12-08,6,2094.73,ols_lag123_recursive
+Azadpur,Tomato,2026-12-09,7,2112.64,ols_lag123_recursive
+Bowenpally,Onion,2026-12-03,1,2991.38,ols_lag123_recursive
+Bowenpally,Onion,2026-12-04,2,3002.91,ols_lag123_recursive
+Bowenpally,Onion,2026-12-05,3,2956.67,ols_lag123_recursive
+Bowenpally,Onion,2026-12-06,4,2928.71,ols_lag123_recursive
+Bowenpally,Onion,2026-12-07,5,2903.96,ols_lag123_recursive
+Bowenpally,Onion,2026-12-08,6,2878.52,ols_lag123_recursive
+Bowenpally,Onion,2026-12-09,7,2855.13,ols_lag123_recursive
+Bowenpally,Potato,2026-12-03,1,1397.58,ols_lag123_recursive
+Bowenpally,Potato,2026-12-04,2,1369.02,ols_lag123_recursive
+Bowenpally,Potato,2026-12-05,3,1351.22,ols_lag123_recursive
+Bowenpally,Potato,2026-12-06,4,1390.27,ols_lag123_recursive
+Bowenpally,Potato,2026-12-07,5,1398.01,ols_lag123_recursive
+Bowenpally,Potato,2026-12-08,6,1396.49,ols_lag123_recursive
+Bowenpally,Potato,2026-12-09,7,1407.94,ols_lag123_recursive
+Bowenpally,Tomato,2026-12-03,1,1379.66,ols_lag123_recursive
+Bowenpally,Tomato,2026-12-04,2,1464.31,ols_lag123_recursive
+Bowenpally,Tomato,2026-12-05,3,1509.96,ols_lag123_recursive
+Bowenpally,Tomato,2026-12-06,4,1587.43,ols_lag123_recursive
+Bowenpally,Tomato,2026-12-07,5,1649.55,ols_lag123_recursive
+Bowenpally,Tomato,2026-12-08,6,1701.4,ols_lag123_recursive
+Bowenpally,Tomato,2026-12-09,7,1753.5,ols_lag123_recursive
+Koyambedu,Onion,2026-12-03,1,2432.16,ols_lag123_recursive
+Koyambedu,Onion,2026-12-04,2,2436.19,ols_lag123_recursive
+Koyambedu,Onion,2026-12-05,3,2453.11,ols_lag123_recursive
+Koyambedu,Onion,2026-12-06,4,2451.22,ols_lag123_recursive
+Koyambedu,Onion,2026-12-07,5,2453.49,ols_lag123_recursive
+Koyambedu,Onion,2026-12-08,6,2456.34,ols_lag123_recursive
+Koyambedu,Onion,2026-12-09,7,2458.35,ols_lag123_recursive
+Koyambedu,Potato,2026-12-03,1,1602.16,ols_lag123_recursive
+Koyambedu,Potato,2026-12-04,2,1555.42,ols_lag123_recursive
+Koyambedu,Potato,2026-12-05,3,1620.36,ols_lag123_recursive
+Koyambedu,Potato,2026-12-06,4,1571.54,ols_lag123_recursive
+Koyambedu,Potato,2026-12-07,5,1537.26,ols_lag123_recursive
+Koyambedu,Potato,2026-12-08,6,1541.68,ols_lag123_recursive
+Koyambedu,Potato,2026-12-09,7,1528.07,ols_lag123_recursive
+Koyambedu,Tomato,2026-12-03,1,2485.54,ols_lag123_recursive
+Koyambedu,Tomato,2026-12-04,2,2399.66,ols_lag123_recursive
+Koyambedu,Tomato,2026-12-05,3,2497.28,ols_lag123_recursive
+Koyambedu,Tomato,2026-12-06,4,2448.42,ols_lag123_recursive
+Koyambedu,Tomato,2026-12-07,5,2424.12,ols_lag123_recursive
+Koyambedu,Tomato,2026-12-08,6,2427.73,ols_lag123_recursive
+Koyambedu,Tomato,2026-12-09,7,2413.48,ols_lag123_recursive
+Muhana,Onion,2026-12-03,1,2128.64,ols_lag123_recursive
+Muhana,Onion,2026-12-04,2,2147.46,ols_lag123_recursive
+Muhana,Onion,2026-12-05,3,2172.87,ols_lag123_recursive
+Muhana,Onion,2026-12-06,4,2191.08,ols_lag123_recursive
+Muhana,Onion,2026-12-07,5,2209.09,ols_lag123_recursive
+Muhana,Onion,2026-12-08,6,2226.36,ols_lag123_recursive
+Muhana,Onion,2026-12-09,7,2242.38,ols_lag123_recursive
+Muhana,Potato,2026-12-03,1,1417.78,ols_lag123_recursive
+Muhana,Potato,2026-12-04,2,1392.19,ols_lag123_recursive
+Muhana,Potato,2026-12-05,3,1403.25,ols_lag123_recursive
+Muhana,Potato,2026-12-06,4,1419.18,ols_lag123_recursive
+Muhana,Potato,2026-12-07,5,1418.35,ols_lag123_recursive
+Muhana,Potato,2026-12-08,6,1421.64,ols_lag123_recursive
+Muhana,Potato,2026-12-09,7,1427.92,ols_lag123_recursive
+Muhana,Tomato,2026-12-03,1,2094.01,ols_lag123_recursive
+Muhana,Tomato,2026-12-04,2,2126.64,ols_lag123_recursive
+Muhana,Tomato,2026-12-05,3,2083.74,ols_lag123_recursive
+Muhana,Tomato,2026-12-06,4,2125.85,ols_lag123_recursive
+Muhana,Tomato,2026-12-07,5,2144.38,ols_lag123_recursive
+Muhana,Tomato,2026-12-08,6,2149.92,ols_lag123_recursive
+Muhana,Tomato,2026-12-09,7,2165.58,ols_lag123_recursive
+Naroda,Onion,2026-12-03,1,2529.79,ols_lag123_recursive
+Naroda,Onion,2026-12-04,2,2509.15,ols_lag123_recursive
+Naroda,Onion,2026-12-05,3,2532.25,ols_lag123_recursive
+Naroda,Onion,2026-12-06,4,2524.37,ols_lag123_recursive
+Naroda,Onion,2026-12-07,5,2521.42,ols_lag123_recursive
+Naroda,Onion,2026-12-08,6,2520.55,ols_lag123_recursive
+Naroda,Onion,2026-12-09,7,2518.64,ols_lag123_recursive
+Naroda,Potato,2026-12-03,1,1555.73,ols_lag123_recursive
+Naroda,Potato,2026-12-04,2,1489.26,ols_lag123_recursive
+Naroda,Potato,2026-12-05,3,1526.83,ols_lag123_recursive
+Naroda,Potato,2026-12-06,4,1516.09,ols_lag123_recursive
+Naroda,Potato,2026-12-07,5,1491.68,ols_lag123_recursive
+Naroda,Potato,2026-12-08,6,1492.55,ols_lag123_recursive
+Naroda,Potato,2026-12-09,7,1489.25,ols_lag123_recursive
+Naroda,Tomato,2026-12-03,1,2725.89,ols_lag123_recursive
+Naroda,Tomato,2026-12-04,2,2616.73,ols_lag123_recursive
+Naroda,Tomato,2026-12-05,3,2661.4,ols_lag123_recursive
+Naroda,Tomato,2026-12-06,4,2615.83,ols_lag123_recursive
+Naroda,Tomato,2026-12-07,5,2578.06,ols_lag123_recursive
+Naroda,Tomato,2026-12-08,6,2563.86,ols_lag123_recursive
+Naroda,Tomato,2026-12-09,7,2540.16,ols_lag123_recursive
+Sealdah Koley Market,Onion,2026-12-03,1,2317.17,ols_lag123_recursive
+Sealdah Koley Market,Onion,2026-12-04,2,2348.08,ols_lag123_recursive
+Sealdah Koley Market,Onion,2026-12-05,3,2349.86,ols_lag123_recursive
+Sealdah Koley Market,Onion,2026-12-06,4,2358.34,ols_lag123_recursive
+Sealdah Koley Market,Onion,2026-12-07,5,2367.21,ols_lag123_recursive
+Sealdah Koley Market,Onion,2026-12-08,6,2374.51,ols_lag123_recursive
+Sealdah Koley Market,Onion,2026-12-09,7,2381.59,ols_lag123_recursive
+Sealdah Koley Market,Potato,2026-12-03,1,1416.0,ols_lag123_recursive
+Sealdah Koley Market,Potato,2026-12-04,2,1537.09,ols_lag123_recursive
+Sealdah Koley Market,Potato,2026-12-05,3,1496.13,ols_lag123_recursive
+Sealdah Koley Market,Potato,2026-12-06,4,1460.81,ols_lag123_recursive
+Sealdah Koley Market,Potato,2026-12-07,5,1482.12,ols_lag123_recursive
+Sealdah Koley Market,Potato,2026-12-08,6,1478.16,ols_lag123_recursive
+Sealdah Koley Market,Potato,2026-12-09,7,1465.97,ols_lag123_recursive
+Sealdah Koley Market,Tomato,2026-12-03,1,3068.1,ols_lag123_recursive
+Sealdah Koley Market,Tomato,2026-12-04,2,3010.15,ols_lag123_recursive
+Sealdah Koley Market,Tomato,2026-12-05,3,2961.19,ols_lag123_recursive
+Sealdah Koley Market,Tomato,2026-12-06,4,2898.27,ols_lag123_recursive
+Sealdah Koley Market,Tomato,2026-12-07,5,2848.26,ols_lag123_recursive
+Sealdah Koley Market,Tomato,2026-12-08,6,2803.53,ols_lag123_recursive
+Sealdah Koley Market,Tomato,2026-12-09,7,2760.15,ols_lag123_recursive
+Vashi,Onion,2026-12-03,1,2140.37,ols_lag123_recursive
+Vashi,Onion,2026-12-04,2,2158.87,ols_lag123_recursive
+Vashi,Onion,2026-12-05,3,2174.89,ols_lag123_recursive
+Vashi,Onion,2026-12-06,4,2195.63,ols_lag123_recursive
+Vashi,Onion,2026-12-07,5,2213.51,ols_lag123_recursive
+Vashi,Onion,2026-12-08,6,2230.18,ols_lag123_recursive
+Vashi,Onion,2026-12-09,7,2246.05,ols_lag123_recursive
+Vashi,Potato,2026-12-03,1,1446.35,ols_lag123_recursive
+Vashi,Potato,2026-12-04,2,1482.6,ols_lag123_recursive
+Vashi,Potato,2026-12-05,3,1411.88,ols_lag123_recursive
+Vashi,Potato,2026-12-06,4,1433.07,ols_lag123_recursive
+Vashi,Potato,2026-12-07,5,1452.17,ols_lag123_recursive
+Vashi,Potato,2026-12-08,6,1439.03,ols_lag123_recursive
+Vashi,Potato,2026-12-09,7,1440.18,ols_lag123_recursive
+Vashi,Tomato,2026-12-03,1,2481.86,ols_lag123_recursive
+Vashi,Tomato,2026-12-04,2,2461.6,ols_lag123_recursive
+Vashi,Tomato,2026-12-05,3,2427.24,ols_lag123_recursive
+Vashi,Tomato,2026-12-06,4,2427.82,ols_lag123_recursive
+Vashi,Tomato,2026-12-07,5,2417.18,ols_lag123_recursive
+Vashi,Tomato,2026-12-08,6,2404.52,ols_lag123_recursive
+Vashi,Tomato,2026-12-09,7,2397.19,ols_lag123_recursive
+Yeshwanthpur,Onion,2026-12-03,1,2116.4,ols_lag123_recursive
+Yeshwanthpur,Onion,2026-12-04,2,2147.93,ols_lag123_recursive
+Yeshwanthpur,Onion,2026-12-05,3,2163.68,ols_lag123_recursive
+Yeshwanthpur,Onion,2026-12-06,4,2184.1,ols_lag123_recursive
+Yeshwanthpur,Onion,2026-12-07,5,2203.09,ols_lag123_recursive
+Yeshwanthpur,Onion,2026-12-08,6,2220.37,ols_lag123_recursive
+Yeshwanthpur,Onion,2026-12-09,7,2236.8,ols_lag123_recursive
+Yeshwanthpur,Potato,2026-12-03,1,1411.45,ols_lag123_recursive
+Yeshwanthpur,Potato,2026-12-04,2,1469.81,ols_lag123_recursive
+Yeshwanthpur,Potato,2026-12-05,3,1448.76,ols_lag123_recursive
+Yeshwanthpur,Potato,2026-12-06,4,1438.01,ols_lag123_recursive
+Yeshwanthpur,Potato,2026-12-07,5,1450.95,ols_lag123_recursive
+Yeshwanthpur,Potato,2026-12-08,6,1449.89,ols_lag123_recursive
+Yeshwanthpur,Potato,2026-12-09,7,1446.34,ols_lag123_recursive
+Yeshwanthpur,Tomato,2026-12-03,1,2167.65,ols_lag123_recursive
+Yeshwanthpur,Tomato,2026-12-04,2,2232.02,ols_lag123_recursive
+Yeshwanthpur,Tomato,2026-12-05,3,2230.33,ols_lag123_recursive
+Yeshwanthpur,Tomato,2026-12-06,4,2226.37,ols_lag123_recursive
+Yeshwanthpur,Tomato,2026-12-07,5,2239.5,ols_lag123_recursive
+Yeshwanthpur,Tomato,2026-12-08,6,2244.16,ols_lag123_recursive
+Yeshwanthpur,Tomato,2026-12-09,7,2247.62,ols_lag123_recursive

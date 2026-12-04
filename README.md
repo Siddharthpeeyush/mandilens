@@ -28,14 +28,14 @@ log. Every report states its source, so portal vs sample data is never
 ambiguous.
 
 <!-- DAILY-UPDATE:START -->
-*Day 53 — 02 Dec 2026*  
+*Day 55 — 04 Dec 2026*  
 *Prices taken from the government's published Agmarknet portal tables — no API key involved.*
 
-![Price trends](charts/price_trends_2026-12-02.svg)
+![Price trends](charts/price_trends_2026-12-04.svg)
 
-![Top movers](charts/top_movers_2026-12-02.svg)
+![Top movers](charts/top_movers_2026-12-04.svg)
 
-📄 [Full daily log](reports/daily/2026-12-02.md)
+📄 [Full daily log](reports/daily/2026-12-04.md)
 <!-- DAILY-UPDATE:END -->
 
 ## 📁 Project structure
