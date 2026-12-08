@@ -1,0 +1,31 @@
+market,commodity,prev_date,prev_price,latest_date,latest_price,gap_days,pct_change,alert,direction
+National,Potato,2026-12-02,567.56,2026-12-03,678.4,1,19.5,True,up
+National,Tomato,2026-12-02,1404.21,2026-12-03,1671.92,1,19.1,True,up
+National,Copra,2026-12-02,23378.11,2026-12-03,20497.76,1,-12.3,True,down
+National,Lentil(Masur)(Whole),2026-12-02,7209.83,2026-12-03,7934.16,1,10.0,True,up
+National,"Sesamum(Sesame,Gingelly,Til)",2026-12-02,13699.69,2026-12-03,14756.11,1,7.7,False,up
+National,Barley(Jau),2026-12-02,2473.07,2026-12-03,2652.75,1,7.3,False,up
+National,Jowar(Sorghum),2026-12-02,4502.56,2026-12-03,4223.19,1,-6.2,False,down
+Sealdah Koley Market,Tomato,2026-12-02,3200.0,2026-12-03,3000.0,1,-6.2,False,down
+Bowenpally,Potato,2026-12-02,1243.79,2026-12-03,1308.25,1,5.2,False,up
+National,Onion,2026-12-02,2521.44,2026-12-03,2648.16,1,5.0,False,up
+Azadpur,Onion,2026-12-02,3563.0,2026-12-03,3438.0,1,-3.5,False,down
+National,Green Gram(Moong)(Whole),2026-12-02,8210.03,2026-12-03,7981.48,1,-2.8,False,down
+National,Paddy(Fine/Superfine/Grade A),2026-12-02,2880.25,2026-12-03,2808.16,1,-2.5,False,down
+National,Bengal Gram(Gram)(Whole),2026-12-02,7264.3,2026-12-03,7419.63,1,2.1,False,up
+National,Safflower,2026-12-02,6704.35,2026-12-03,6571.79,1,-2.0,False,down
+National,Maize,2026-12-02,2684.57,2026-12-03,2735.2,1,1.9,False,up
+National,Ragi(Finger Millet),2026-12-02,3312.67,2026-12-03,3260.79,1,-1.6,False,down
+National,Paddy(Common),2026-12-02,3175.36,2026-12-03,3130.15,1,-1.4,False,down
+National,Black Gram(Urd Beans)(Whole),2026-12-02,7511.54,2026-12-03,7423.21,1,-1.2,False,down
+National,Red Gram/Arhar/Tur(Whole),2026-12-02,9268.36,2026-12-03,9381.13,1,1.2,False,up
+National,Wheat,2026-12-02,2750.43,2026-12-03,2776.44,1,0.9,False,up
+National,Mustard,2026-12-02,8963.09,2026-12-03,8890.04,1,-0.8,False,down
+National,Groundnut,2026-12-02,7199.52,2026-12-03,7247.7,1,0.7,False,up
+National,Sunflower/Sunflower Seed,2026-12-02,7262.0,2026-12-03,7303.2,1,0.6,False,up
+National,Soyabean,2026-12-02,7326.03,2026-12-03,7365.84,1,0.5,False,up
+Azadpur,Potato,2026-12-02,1126.0,2026-12-03,1131.0,1,0.4,False,up
+National,Cotton,2026-12-02,9150.43,2026-12-03,9182.49,1,0.4,False,up
+Bowenpally,Tomato,2026-12-02,1200.0,2026-12-03,1200.0,1,0.0,False,down
+National,Bajra(Pearl Millet/Cumbu),2026-12-02,2579.01,2026-12-03,2578.08,1,-0.0,False,down
+Azadpur,Tomato,2026-12-02,1931.0,2026-12-03,1931.0,1,0.0,False,down
